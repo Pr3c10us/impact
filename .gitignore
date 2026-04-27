@@ -1,0 +1,10 @@
+/.env
+/.idea
+/books
+/database.db
+/tmp
+/uploads
+/bin
+/frames
+/bnframes
+/edited
